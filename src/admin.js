@@ -63,16 +63,25 @@ export async function doLogin(req, db, form) {
 
 export async function dashboard(req, db, user) {
   const q = async (sql, ...b) => { try { return (await db.prepare(sql).bind(...b).all()).results || []; } catch { return []; } };
-  const counts = await q(`SELECT 'villages' k, count(*) n FROM villages UNION ALL SELECT 'landmarks', count(*) FROM landmarks
-    UNION ALL SELECT 'figures', count(*) FROM figures UNION ALL SELECT 'schools', count(*) FROM schools
-    UNION ALL SELECT 'projects', count(*) FROM projects UNION ALL SELECT 'news', count(*) FROM news
-    UNION ALL SELECT 'pending_news', count(*) FROM news WHERE status='pending'
-    UNION ALL SELECT 'pending_feed', count(*) FROM feed_items WHERE status='pending'
-    UNION ALL SELECT 'submissions', count(*) FROM submissions WHERE status='new'`);
+  // D1 caps compound SELECT terms, so counts are scalar subqueries in one row.
+  const counts = await (async () => {
+    try {
+      const row = await db.prepare(`SELECT
+        (SELECT count(*) FROM villages) villages, (SELECT count(*) FROM landmarks) landmarks,
+        (SELECT count(*) FROM figures) figures, (SELECT count(*) FROM schools) schools,
+        (SELECT count(*) FROM projects) projects, (SELECT count(*) FROM news) news,
+        (SELECT count(*) FROM news WHERE status='pending') pending_news,
+        (SELECT count(*) FROM feed_items WHERE status='pending') pending_feed,
+        (SELECT count(*) FROM survey_households WHERE status='new') pending_survey,
+        (SELECT count(*) FROM submissions WHERE status='new') submissions`).first();
+      return row ? Object.entries(row).map(([k, n]) => ({ k, n })) : [];
+    } catch { return []; }
+  })();
   const recent = await q(`SELECT ts,user_email,action,tbl,row_id,summary FROM audit ORDER BY id DESC LIMIT 12`);
   const tiles = counts.map(c => `<div class="stat"><b>${c.n}</b><span>${{
     villages: 'قرية', landmarks: 'معلم', figures: 'شخصية', schools: 'مدرسة', projects: 'مشروع', news: 'خبر',
-    pending_news: 'خبر بانتظار المراجعة', pending_feed: 'عنصر مجمّع بانتظار المراجعة', submissions: 'رسالة جديدة' }[c.k] || c.k}</span></div>`).join('');
+    pending_news: 'خبر بانتظار المراجعة', pending_feed: 'عنصر مجمّع بانتظار المراجعة',
+    pending_survey: 'استبانة بانتظار المراجعة', submissions: 'رسالة جديدة' }[c.k] || c.k}</span></div>`).join('');
   const tables = Object.entries(TABLES).filter(([, t]) => can(user, t.minRole))
     .map(([k, t]) => `<a class="btn small blue" href="/admin/t/${k}">${esc(t.label)}</a>`).join(' ');
   return adminShell(user, 'home', `<h1>لوحة التحكم</h1>
