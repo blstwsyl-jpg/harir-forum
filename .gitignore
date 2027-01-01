@@ -1,0 +1,6 @@
+node_modules/
+.wrangler/
+backup/
+*.sql.tmp
+admin.sql
+.env

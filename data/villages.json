@@ -1,0 +1,490 @@
+[
+ {
+  "slug": "fuqaha",
+  "name_ar": "الفقهاء",
+  "name_en": "",
+  "center_ar": "مركز الفقهاء",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "أعلى قمة جبل حرير وأكبر قرى الجبل وأقدمها، وتُعدّ المركز الرئيس للمنطقة. شُيّدت مبانيها من حجر «القهر» الصلد، وسميت بالفقهاء لكثرة من كان فيها من القضاة والمأذونين الشرعيين وكتّاب الوثائق الذين تخرّجوا على علماء من جبلة. فيها المركز الصحي وثانوية بُنيت عام 2000م، وفي قمتها الجنوبية الشرقية قلعة الزبرة، وشمال شرقها دقة الولي، وغربها مسجد الحضرمي (670هـ).",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "high",
+  "sources": [
+   "ayyam2008",
+   "wiki_ar",
+   "user_report",
+   "moe_visit"
+  ]
+ },
+ {
+  "slug": "hawta",
+  "name_ar": "الحوطة",
+  "name_en": "",
+  "center_ar": "مركز الفقهاء",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "امتداد لقرية الفقهاء، وفيها بعض المحلات ويتم فيها تسويق المنتجات الزراعية، ويوجد فيها المركز الصحي والثانوية. زارها مدير تربية الحصين في أكتوبر 2025 واطلع على ثانوية الحوطة.",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "high",
+  "sources": [
+   "ayyam2008",
+   "moe_visit"
+  ]
+ },
+ {
+  "slug": "marafda",
+  "name_ar": "المرافدة",
+  "name_en": "",
+  "center_ar": "الطرف الجنوبي",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "من قرى الطرف الجنوبي لجبل حرير، وذُكرت ضمن قرى الجبل في استطلاع الأيام 2015 وفي قوائم اللجان المجتمعية لأعمال رصف الطريق.",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "medium",
+  "sources": [
+   "ayyam2008",
+   "ayyam2015",
+   "omana_naqil"
+  ]
+ },
+ {
+  "slug": "hardud",
+  "name_ar": "الحردود",
+  "name_en": "",
+  "center_ar": "الطرف الجنوبي",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "من قرى الطرف الجنوبي لجبل حرير كما وردت في وصف الأيام للمعالم والقرى.",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "medium",
+  "sources": [
+   "ayyam2008",
+   "ayyam2015"
+  ]
+ },
+ {
+  "slug": "hajla",
+  "name_ar": "حجلة",
+  "name_en": "",
+  "center_ar": "الطرف الجنوبي",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "من قرى الطرف الجنوبي لجبل حرير.",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "medium",
+  "sources": [
+   "ayyam2008",
+   "ayyam2015"
+  ]
+ },
+ {
+  "slug": "jaws",
+  "name_ar": "الجوس",
+  "name_en": "",
+  "center_ar": "قرى حرير الغربية",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "من قرى الجبل، وذُكرت عام 2022 ضمن القرى التي طالب أهلها بشق طريق رئيسي يربطها بالقبل ثم شكع فالضالع.",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "medium",
+  "sources": [
+   "ayyam2008",
+   "naqed_west"
+  ]
+ },
+ {
+  "slug": "muhayra",
+  "name_ar": "المهيرة",
+  "name_en": "",
+  "center_ar": "الطرف الجنوبي",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "وردت باسم «المهيرة» (وفي رواية «اليمهرة») ضمن قرى الطرف الجنوبي.",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "medium",
+  "sources": [
+   "ayyam2008",
+   "ayyam2015"
+  ]
+ },
+ {
+  "slug": "masnaa",
+  "name_ar": "المصنعة",
+  "name_en": "",
+  "center_ar": "الطرف الجنوبي",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "من قرى الطرف الجنوبي، وذُكر وجود حصون قديمة ومبانٍ أثرية في المصنعة جنوب حرير.",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "medium",
+  "sources": [
+   "ayyam2008",
+   "ayyam2015"
+  ]
+ },
+ {
+  "slug": "adaina",
+  "name_ar": "عدينة",
+  "name_en": "",
+  "center_ar": "مركز عدينة",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "من أكبر قرى الجبل في طرفه الشمالي، تشتهر بزراعة البُن والحبوب ووفرة المياه. وفيها أُشهر المنتدى في 4 نوفمبر 2025، وذُكرت سبّاقتها بتأسيس أول جمعية خيرية على مستوى المحافظة، وفيها يجري تنفيذ مشروع ملعب رياضي بتمويل رجل الأعمال منصور العطري (2025).",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "high",
+  "sources": [
+   "ayyam2008",
+   "adngad_decl",
+   "ayyam_decl",
+   "aden24_stadium"
+  ]
+ },
+ {
+  "slug": "arshi",
+  "name_ar": "عرشي",
+  "name_en": "",
+  "center_ar": "مركز عرشي والظاهرة",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "قرية جبلية على قمة جبل حرير، تبعد نحو 20 كم شمال شرق مدينة الضالع، يقطنها أبناء قبيلتي العجلمي والحريري. تزدهر فيها الزراعة لوفرة المياه، وتشتهر بالفواكه والخضروات والقات والقهوة والموز والحبوب، وفيها ينابيع جعور وعفاق والهذرة. نُفّذ فيها عام 2018 رصف طريق حجري بطول 200 متر عبر منظمة ACTED، وفي نوفمبر 2020 مشروع مياه لـ1300 نسمة عبر منظمة CARE. وفيها احتُضنت المسابقة الرمضانية الثقافية في مارس 2026.",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "high",
+  "sources": [
+   "wiki_arshi",
+   "adentm_ramadan",
+   "ayyam2008"
+  ]
+ },
+ {
+  "slug": "zahira",
+  "name_ar": "الظاهرة",
+  "name_en": "",
+  "center_ar": "مركز عرشي والظاهرة",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "من قرى الطرف الشمالي، وتشتهر بزراعة البن. فيها مدرسة المستقبل التي زارها مدير تربية الحصين في أكتوبر 2025.",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "medium",
+  "sources": [
+   "wiki_ar",
+   "ayyam2008",
+   "moe_visit"
+  ]
+ },
+ {
+  "slug": "marat",
+  "name_ar": "مرات",
+  "name_en": "",
+  "center_ar": "مركز مرات",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "من قرى الطرف الشمالي، تتميز بسعة الأراضي والآبار السطحية. فيها مدرسة عبدالرحمن بن عوف، وفريق مركز مرات فاز بالمركز الأول في المسابقة الرمضانية الثقافية 2026.",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "high",
+  "sources": [
+   "ayyam2008",
+   "omana_school",
+   "adentm_ramadan"
+  ]
+ },
+ {
+  "slug": "ansi",
+  "name_ar": "العنسي",
+  "name_en": "",
+  "center_ar": "مركز العنسي",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "مركز قروي في جبل حرير، وتتبع له قرية الغشة. شارك فريق مركز العنسي في المسابقة الرمضانية 2026 وحلّ ثانياً، وذُكرت قرى «العنسي الغربية» في مطلب شق طريق الشهيد زياد الحريري.",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "medium",
+  "sources": [
+   "shabwah_ghasha",
+   "adentm_ramadan",
+   "naqed_west",
+   "saut_ziad"
+  ]
+ },
+ {
+  "slug": "ghasha",
+  "name_ar": "الغشة",
+  "name_en": "",
+  "center_ar": "مركز العنسي",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "قرية في أقصى جبل حرير من جهة الشرق يعيش فيها نحو 70 نسمة (2024). تعاني وعورة الطريق وغياب الخدمات، وأقرب مدرسة تبعد نحو 5 كم يقطعها الأطفال سيراً على الأقدام. تربة خصبة وإنتاج زراعي متميز، ويعتمد أهلها على الزراعة وتربية الماشية، وأسسوا «مجالس القرى» لمتابعة المبادرات.",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "high",
+  "sources": [
+   "shabwah_ghasha",
+   "ayyam2008",
+   "ayyam2015"
+  ]
+ },
+ {
+  "slug": "hisn_badawi",
+  "name_ar": "حصن البدوي",
+  "name_en": "",
+  "center_ar": "القرى الشرقية",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "من قرى جبل حرير في الطرف الشرقي، ويُذكر قربها وادي نشام الذي يحتوي خزانات وصهاريج حجرية منحوتة.",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "medium",
+  "sources": [
+   "ayyam2008"
+  ]
+ },
+ {
+  "slug": "asiqa",
+  "name_ar": "عسيقة",
+  "name_en": "",
+  "center_ar": "القرى الشرقية",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "من القرى الشرقية في نهاية السلسلة الجبلية. ذكر استطلاع الأيام 2015 أن قرى الغشة وعسيقة لم تصلها الطرق، وأن المرضى كانوا يُحملون على الأكتاف والمواد الغذائية على ظهور الحمير.",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "medium",
+  "sources": [
+   "ayyam2008",
+   "ayyam2015"
+  ]
+ },
+ {
+  "slug": "mushaira",
+  "name_ar": "مشيرعة",
+  "name_en": "",
+  "center_ar": "القرى الشرقية",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "من القرى الشرقية في نهاية السلسلة الجبلية لجبل حرير.",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "medium",
+  "sources": [
+   "ayyam2008",
+   "ayyam2015"
+  ]
+ },
+ {
+  "slug": "mathad",
+  "name_ar": "مثعد",
+  "name_en": "",
+  "center_ar": "القرى الشرقية",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "من القرى الشرقية، وذُكرت ضمن مسارات الربط المقترحة نحو حالمين ويافع عبر (مثعدة – موقر – حمام شرعة).",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "medium",
+  "sources": [
+   "ayyam2008",
+   "ayyam2007"
+  ]
+ },
+ {
+  "slug": "maarid",
+  "name_ar": "المعاريض",
+  "name_en": "",
+  "center_ar": "قرى حرير الغربية",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "من قرى جبل حرير من الجهة الغربية.",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "medium",
+  "sources": [
+   "ayyam2008"
+  ]
+ },
+ {
+  "slug": "qabal",
+  "name_ar": "القبل",
+  "name_en": "",
+  "center_ar": "قرى حرير الغربية",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "من القرى الغربية، وذُكرت عام 2022 و2024–2025 كنقطة ربط الطريق الجديد (مشروع الشهيد زياد الحريري) الذي يصل قرى غرب حرير بالقبل ثم شكع فالضالع.",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "medium",
+  "sources": [
+   "ayyam2008",
+   "naqed_west",
+   "saut_ziad",
+   "adentm_road"
+  ]
+ },
+ {
+  "slug": "azan",
+  "name_ar": "عزن",
+  "name_en": "",
+  "center_ar": "قرى حرير الغربية",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "من قرى جبل حرير الغربية.",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "medium",
+  "sources": [
+   "ayyam2008"
+  ]
+ },
+ {
+  "slug": "lakmat_nawab",
+  "name_ar": "لكمة النواب",
+  "name_en": "",
+  "center_ar": "قرى حرير الغربية",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "من القرى الغربية، وتُذكر أيضاً ضمن نقاط نهاية السلسلة الجبلية غرباً.",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "medium",
+  "sources": [
+   "ayyam2008"
+  ]
+ },
+ {
+  "slug": "qarma",
+  "name_ar": "القرمة",
+  "name_en": "",
+  "center_ar": "قرى حرير الغربية",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "من قرى جبل حرير الغربية.",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "medium",
+  "sources": [
+   "ayyam2008"
+  ]
+ },
+ {
+  "slug": "ataba",
+  "name_ar": "عتّابة",
+  "name_en": "",
+  "center_ar": "قرى حرير الغربية",
+  "lat": null,
+  "lon": null,
+  "coord_note": "لا تتوفر إحداثيات موثّقة لهذه القرية بعد؛ تُضاف من مسح GPS ميداني أو من مصدر خرائطي موثوق.",
+  "population": null,
+  "population_year": null,
+  "population_source": "",
+  "summary_ar": "من القرى الغربية، وذُكر وجود نقوش وكتابات قديمة على «رمة وعتابة».",
+  "summary_en": "",
+  "services_ar": "",
+  "verification": "medium",
+  "sources": [
+   "ayyam2008",
+   "user_report"
+  ]
+ }
+]

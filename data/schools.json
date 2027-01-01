@@ -1,0 +1,130 @@
+[
+ {
+  "name_ar": "مدرسة المستقبل",
+  "name_en": "",
+  "village_slug": "zahira",
+  "stage": "أساسي",
+  "ownership": "حكومية",
+  "students": null,
+  "teachers": null,
+  "building_status": "",
+  "photo_url": "",
+  "source": "زارها مدير إدارة التربية والتعليم بمديرية الحصين في 15 أكتوبر 2025 واطلع على الفصول وسير العملية التعليمية.",
+  "verification": "high",
+  "sources": [
+   "moe_visit"
+  ]
+ },
+ {
+  "name_ar": "ثانوية الحوطة حرير",
+  "name_en": "",
+  "village_slug": "hawta",
+  "stage": "ثانوي",
+  "ownership": "حكومية",
+  "students": null,
+  "teachers": null,
+  "building_status": "",
+  "photo_url": "",
+  "source": "ذُكرت في زيارة مدير التربية بالحصين (15 أكتوبر 2025)، ومديرها عسكر علي سعيد.",
+  "verification": "high",
+  "sources": [
+   "moe_visit"
+  ]
+ },
+ {
+  "name_ar": "مدرسة بلقيس للبنات",
+  "name_en": "",
+  "village_slug": "hawta",
+  "stage": "أساسي",
+  "ownership": "حكومية",
+  "students": null,
+  "teachers": null,
+  "building_status": "",
+  "photo_url": "",
+  "source": "من المدارس التي التقى مديرُ التربية مديريها في 15 أكتوبر 2025؛ لم يُحدَّد موقعها بدقة في المصدر.",
+  "verification": "medium",
+  "sources": [
+   "moe_visit"
+  ]
+ },
+ {
+  "name_ar": "مدرسة الفقهاء",
+  "name_en": "",
+  "village_slug": "fuqaha",
+  "stage": "أساسي",
+  "ownership": "حكومية",
+  "students": null,
+  "teachers": null,
+  "building_status": "",
+  "photo_url": "",
+  "source": "من المدارس التي التقى مديرُ التربية مديريها في 15 أكتوبر 2025.",
+  "verification": "medium",
+  "sources": [
+   "moe_visit"
+  ]
+ },
+ {
+  "name_ar": "مدرسة القادسية",
+  "name_en": "",
+  "village_slug": "fuqaha",
+  "stage": "أساسي",
+  "ownership": "حكومية",
+  "students": null,
+  "teachers": null,
+  "building_status": "",
+  "photo_url": "",
+  "source": "من المدارس التي التقى مديرُ التربية مديريها في 15 أكتوبر 2025؛ لم يُحدَّد موقعها بدقة في المصدر.",
+  "verification": "medium",
+  "sources": [
+   "moe_visit"
+  ]
+ },
+ {
+  "name_ar": "مدرسة عبدالرحمن بن عوف",
+  "name_en": "",
+  "village_slug": "marat",
+  "stage": "أساسي",
+  "ownership": "حكومية",
+  "students": null,
+  "teachers": null,
+  "building_status": "",
+  "photo_url": "",
+  "source": "أقامت حفل تكريم أوائل الطلاب للعام 2023/2024 في 17 سبتمبر 2024، ومديرها عبدالناصر المفلحي، برعاية صندوق الشباب الخيري لأبناء مرات.",
+  "verification": "high",
+  "sources": [
+   "omana_school"
+  ]
+ },
+ {
+  "name_ar": "ثانوية الفقهاء",
+  "name_en": "",
+  "village_slug": "fuqaha",
+  "stage": "ثانوي",
+  "ownership": "حكومية",
+  "students": null,
+  "teachers": null,
+  "building_status": "",
+  "photo_url": "",
+  "source": "ثانوية بُنيت عام 2000م في قرية الفقهاء بحسب الوصف الصحفي للقرى والمعالم.",
+  "verification": "medium",
+  "sources": [
+   "ayyam2008"
+  ]
+ },
+ {
+  "name_ar": "مدرسة «سكول» التاريخية",
+  "name_en": "",
+  "village_slug": "fuqaha",
+  "stage": "أساسي",
+  "ownership": "حكومية",
+  "students": null,
+  "teachers": null,
+  "building_status": "",
+  "photo_url": "",
+  "source": "أول مدرسة في حرير، شُيّدت عام 1950م في موقع متوسط لقرى الجبل، موحّدة للبنين والبنات.",
+  "verification": "high",
+  "sources": [
+   "ayyam2008"
+  ]
+ }
+]

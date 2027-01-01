@@ -1,0 +1,180 @@
+[
+ {
+  "slug": "qalat-zabra",
+  "name_ar": "قلعة الزبرة",
+  "name_en": "",
+  "type": "حصن",
+  "village_slug": "fuqaha",
+  "description_ar": "قلعة صلدة في القمة الجنوبية الشرقية لقرية الفقهاء، تحتوي آثار حصون قديمة وبقايا سور ومنشآت حراسة وكهوفاً. يتوسط المبنى قلعة صلدة كُتبت عليها نقوش ورسومات حميرية قديمة، وبجانبها سدود منحوتة، وعلى صدرها كتابة بخط النسخ: «هيهات، هيهات لا تملكوا مفاتيحكم البنات…».",
+  "description_en": "",
+  "built_text": "لم يثبت تاريخ البناء في المصادر المتاحة.",
+  "condition_ar": "قائمة، لكنها بحاجة إلى ترميم وتوثيق ميداني.",
+  "lat": null,
+  "lon": null,
+  "verification": "high",
+  "sources": [
+   "ayyam2008",
+   "user_report"
+  ]
+ },
+ {
+  "slug": "daqqat-alwali",
+  "name_ar": "دقة الولي وعلم ماعود",
+  "name_en": "",
+  "type": "مقام ومعلم",
+  "village_slug": "fuqaha",
+  "description_ar": "في الجهة الشمالية الشرقية لقرية الفقهاء. مبنى من الحجر مطلي باللون الأبيض وملبس بالفضة ذات قبة رافعة، بداخله أعمدة خشبية من الأبنوس وكتابات قرآنية وتقسيم معاشير الولي والنذور وتواريخ الترميم ونقوش وزخارف. وإلى الجهة الغربية خزان مياه منحوت في الصخور يُعرف بسد الولي، وبجانبه بركة للوضوء ومبنى صغير لطبخ الولائم والنذور.",
+  "description_en": "",
+  "built_text": "لم يثبت تاريخ البناء.",
+  "condition_ar": "قائم، وتقام عنده مناسبات؛ يحتاج توثيقاً وترميماً.",
+  "lat": null,
+  "lon": null,
+  "verification": "high",
+  "sources": [
+   "ayyam2008",
+   "user_report"
+  ]
+ },
+ {
+  "slug": "masjid-alhadrami",
+  "name_ar": "مسجد الحضرمي",
+  "name_en": "",
+  "type": "مسجد",
+  "village_slug": "fuqaha",
+  "description_ar": "مسجد جامع في غرب قرية الفقهاء، بُني عام 670هـ على يد العلامة محمد بن عبدالعزيز الكندي الحضرمي الذي كان يدرّس علوم الفقه والدين لأبناء حرير وتوفي عام 732هـ. يُعد من أقدم مساجد جبل حرير وما يزال قائماً حتى اليوم.",
+  "description_en": "",
+  "built_text": "670هـ",
+  "condition_ar": "قائم ويُصلّى فيه.",
+  "lat": null,
+  "lon": null,
+  "verification": "high",
+  "sources": [
+   "ayyam2008",
+   "user_report"
+  ]
+ },
+ {
+  "slug": "naqush-rumma",
+  "name_ar": "نقوش وكتابات قديمة (رمة وعتابة)",
+  "name_en": "",
+  "type": "نقش",
+  "village_slug": "ataba",
+  "description_ar": "نقوش وكتابات قديمة على قمة جبل حرير وعلى «رمة وعتابة» وفي الكتل الصخرية، تدل على أن الإنسان القديم سكن قمم الجبل.",
+  "description_en": "",
+  "built_text": "غير محدد؛ تُنسب إلى العصور الحميرية بحسب الوصف الصحفي.",
+  "condition_ar": "مكشوفة وتحتاج حماية وتوثيقاً علمياً.",
+  "lat": null,
+  "lon": null,
+  "verification": "medium",
+  "sources": [
+   "ayyam2008",
+   "user_report"
+  ]
+ },
+ {
+  "slug": "qila-sayd",
+  "name_ar": "قلاع الصيد ونقوش وادي عدينة",
+  "name_en": "",
+  "type": "موقع أثري",
+  "village_slug": "adaina",
+  "description_ar": "في رأس وادي عدينة كتابات حميرية ورسومات للحيوانات على قلاع صلدة تسمى «قلاع الصيد»، إضافة إلى آثار بقايا حصون في شعبة صبيح ولكمة الجعدي والنجدية ولكمة الفقه.",
+  "description_en": "",
+  "built_text": "غير محدد.",
+  "condition_ar": "غير موثّقة علمياً.",
+  "lat": null,
+  "lon": null,
+  "verification": "medium",
+  "sources": [
+   "ayyam2008",
+   "user_report"
+  ]
+ },
+ {
+  "slug": "kharaba",
+  "name_ar": "الخرابة (أطلال حصون)",
+  "name_en": "",
+  "type": "موقع أثري",
+  "village_slug": "adaina",
+  "description_ar": "أطلال حصون أسفل وادي عدينة، ضمن ما وصفه المسح الأولي للمعالم الأثرية في جبل حرير.",
+  "description_en": "",
+  "built_text": "غير محدد.",
+  "condition_ar": "غير موثّقة علمياً.",
+  "lat": null,
+  "lon": null,
+  "verification": "medium",
+  "sources": [
+   "ayyam2008",
+   "user_report"
+  ]
+ },
+ {
+  "slug": "siyaj-nasham",
+  "name_ar": "خزانات وصهاريج وادي نشام",
+  "name_en": "",
+  "type": "منشأة مائية",
+  "village_slug": "hisn_badawi",
+  "description_ar": "آثار وحصون وخزانات مياه منحوتة في الجبال، منها خزانات وصهاريج حجرية في وادي نشام قرب حصن البدوي، وسد منحوت عند دقة ظفار وديور الحرب.",
+  "description_en": "",
+  "built_text": "غير محدد.",
+  "condition_ar": "غير موثّقة علمياً.",
+  "lat": null,
+  "lon": null,
+  "verification": "medium",
+  "sources": [
+   "ayyam2008",
+   "user_report"
+  ]
+ },
+ {
+  "slug": "sudud-maqabir",
+  "name_ar": "سدود منحوتة ومدافن صخرية",
+  "name_en": "",
+  "type": "منشأة مائية",
+  "village_slug": "fuqaha",
+  "description_ar": "على قمم جبل حرير وصخوره: سدود منحوتة لتخزين المياه، ومدافن محفورة في الصخر، وبقايا حصون قديمة، وُصفت بأن لها ارتباطاً محتملاً بآثار جبل عقرم في شكع.",
+  "description_en": "",
+  "built_text": "غير محدد.",
+  "condition_ar": "مكشوفة.",
+  "lat": null,
+  "lon": null,
+  "verification": "medium",
+  "sources": [
+   "ayyam2008"
+  ]
+ },
+ {
+  "slug": "husun-janub",
+  "name_ar": "حصون الفردة ولكمة السلف والمصنعة",
+  "name_en": "",
+  "type": "حصن",
+  "village_slug": "masnaa",
+  "description_ar": "مبانٍ وحصون قديمة في جنوب حرير: الفردة ولكمة السلف وفي قرية المصنعة، مع خزانات ومدافن وقبور قديمة وكتابات ونقوش حميرية.",
+  "description_en": "",
+  "built_text": "غير محدد.",
+  "condition_ar": "غير موثّقة علمياً.",
+  "lat": null,
+  "lon": null,
+  "verification": "medium",
+  "sources": [
+   "ayyam2008"
+  ]
+ },
+ {
+  "slug": "school-1950",
+  "name_ar": "مدرسة «سكول» 1950",
+  "name_en": "",
+  "type": "مدرسة تاريخية",
+  "village_slug": "fuqaha",
+  "description_ar": "أول مدرسة بُنيت في حرير، شُيّدت عام 1950 في موقع متوسط لقرى الجبل، وكانت موحّدة للبنين والبنات، وتُعرف محلياً باسم «سكول» (School).",
+  "description_en": "",
+  "built_text": "1950م",
+  "condition_ar": "لم يوثّق وضعها الحالي في المصادر المتاحة.",
+  "lat": null,
+  "lon": null,
+  "verification": "high",
+  "sources": [
+   "ayyam2008",
+   "user_report"
+  ]
+ }
+]

@@ -1,0 +1,22 @@
+# Cloudflare Workers + D1 — free plan only. No paid features are required.
+name = "harir-forum"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+workers_dev = true
+
+# Free-plan limits are documented in docs/HOSTING.md (Workers: 100k requests/day,
+# D1: 5M row reads/day, 100k row writes/day, 5 GB storage).
+[[d1_databases]]
+binding = "DB"
+database_name = "harir"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "schema"
+
+# Scheduled news aggregation (cron triggers are available on the free plan).
+[triggers]
+crons = ["17 */6 * * *"]
+
+[vars]
+SITE_NAME_AR = "منتدى حرير الثقافي التنموي"
+SITE_NAME_EN = "Harir Cultural & Development Forum"
+# Never put secrets here. Use `wrangler secret put` (see docs/DEPLOY.md).

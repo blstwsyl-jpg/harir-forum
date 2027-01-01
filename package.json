@@ -1,0 +1,19 @@
+{
+  "name": "harir-forum",
+  "version": "1.0.0",
+  "private": true,
+  "description": "الموقع الرسمي لمنتدى حرير الثقافي التنموي — Official website of the Harir Cultural & Development Forum (Jabal Harir, Al-Dhale', Yemen)",
+  "license": "MIT",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:local": "wrangler d1 execute harir --local --file=./schema/schema.sql && wrangler d1 execute harir --local --file=./schema/seed.sql",
+    "db:remote": "wrangler d1 execute harir --remote --file=./schema/schema.sql && wrangler d1 execute harir --remote --file=./schema/seed.sql",
+    "db:export": "wrangler d1 export harir --remote --output=./backup/harir-$(date +%F).sql",
+    "seed:build": "python3 scripts/build_seed.py"
+  },
+  "devDependencies": {
+    "wrangler": "^3.114.17"
+  },
+  "type": "module"
+}

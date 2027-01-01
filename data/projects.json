@@ -1,0 +1,131 @@
+[
+ {
+  "name_ar": "رصف نقيل حبان — المرحلة الأولى والثانية",
+  "sector": "طرق",
+  "area_slug": "fuqaha",
+  "funder": "منظمة الغذاء العالمي (WFP)",
+  "implementer": "منظمة كير العالمية (CARE) عبر اللجان المجتمعية",
+  "year": "2021",
+  "cost": "",
+  "beneficiaries": "633 أسرة مستهدفة في المرحلة الثانية (منها 100 أسرة لمرات وعدينة)",
+  "status": "done",
+  "source": "المرحلة الأولى: نحو 1150 م طولاً × 4 م عرضاً، والثانية: نحو 600 م في شهر ونصف (14 مارس 2021).",
+  "verification": "high",
+  "sources": [
+   "omana_naqil"
+  ]
+ },
+ {
+  "name_ar": "رصف طريق حجري في عرشي (200 م)",
+  "sector": "طرق",
+  "area_slug": "arshi",
+  "funder": "—",
+  "implementer": "منظمة ACTED",
+  "year": "2018",
+  "cost": "",
+  "beneficiaries": "",
+  "status": "done",
+  "source": "ضمن برنامج «العمل مقابل الغذاء»، يربط بين وادي جعور شرقاً ونجد عرشي غرباً.",
+  "verification": "medium",
+  "sources": [
+   "wiki_arshi"
+  ]
+ },
+ {
+  "name_ar": "مشروع مياه قرية عرشي",
+  "sector": "مياه",
+  "area_slug": "arshi",
+  "funder": "—",
+  "implementer": "منظمة كير العالمية (CARE)",
+  "year": "2020",
+  "cost": "",
+  "beneficiaries": "نحو 1300 نسمة",
+  "status": "done",
+  "source": "أُطلق في نوفمبر 2020 ويخدم سكان عرشي والمناطق المجاورة.",
+  "verification": "medium",
+  "sources": [
+   "wiki_arshi"
+  ]
+ },
+ {
+  "name_ar": "تمويل رصف نقيل حبان وعدينة",
+  "sector": "طرق",
+  "area_slug": "adaina",
+  "funder": "الصندوق الاجتماعي للتنمية",
+  "implementer": "—",
+  "year": "2017",
+  "cost": "200 ألف دولار",
+  "beneficiaries": "",
+  "status": "ongoing",
+  "source": "أعلنه محافظ الضالع في زيارته لبلدة جبل حرير في 11 مارس 2017 ضمن تمويلات مرصودة.",
+  "verification": "medium",
+  "sources": [
+   "eshteraky_2017"
+  ]
+ },
+ {
+  "name_ar": "ملعب رياضي في جبل حرير",
+  "sector": "رياضة",
+  "area_slug": "adaina",
+  "funder": "رجل الأعمال الشيخ منصور العطري",
+  "implementer": "مكتب الشباب والرياضة بالضالع",
+  "year": "2025",
+  "cost": "",
+  "beneficiaries": "",
+  "status": "ongoing",
+  "source": "زيارة ميدانية لموقع التنفيذ في 16 أغسطس 2025.",
+  "verification": "high",
+  "sources": [
+   "aden24_stadium"
+  ]
+ },
+ {
+  "name_ar": "طريق الشهيد زياد الحريري (ربط غرب حرير بالقبل)",
+  "sector": "طرق",
+  "area_slug": "qabal",
+  "funder": "تبرعات رجال الخير وأهالي المنطقة (حملة مجتمعية)",
+  "implementer": "لجان مجتمعية",
+  "year": "2024–2025",
+  "cost": "نحو 100 ألف دولار في الحملة (منها 87 ألفاً حدّدها مهندس المشروع)",
+  "beneficiaries": "",
+  "status": "ongoing",
+  "source": "3 كم تربط قرى غرب حرير بالقبل ثم لكمة النوب وشكع، وتختصر المسافة من نحو 10 كم إلى 3 كم؛ المرحلة الأولى شارفت على الانتهاء في مايو 2025.",
+  "verification": "high",
+  "sources": [
+   "saut_ziad",
+   "adentm_road"
+  ]
+ },
+ {
+  "name_ar": "الطريق الرئيسي لجبل حرير (1984)",
+  "sector": "طرق",
+  "area_slug": "fuqaha",
+  "funder": "السلطة المحلية",
+  "implementer": "—",
+  "year": "1984",
+  "cost": "",
+  "beneficiaries": "",
+  "status": "stalled",
+  "source": "افتُتح عام 1984 ولم يجرِ عليه تجديد حتى 2007 بحسب الأيام؛ ويعتمد الأهالي على الرصّ المجتمعي.",
+  "verification": "medium",
+  "sources": [
+   "ayyam2007"
+  ]
+ },
+ {
+  "name_ar": "طريق الضالع–شكع–حرير",
+  "sector": "طرق",
+  "area_slug": "qabal",
+  "funder": "محافظة الضالع",
+  "implementer": "مكتب الرواد للمقاولات",
+  "year": "2005–2010",
+  "cost": "",
+  "beneficiaries": "",
+  "status": "stalled",
+  "source": "بدأ الشق من القراعي مروراً بشكع وسُفلت جزء منه، ثم تعثر أواخر 2010 وخربت السيول ما أُنجز.",
+  "verification": "medium",
+  "sources": [
+   "ayyam2015"
+  ]
+ }
+]

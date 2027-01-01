@@ -1,0 +1,32 @@
+[
+ {
+  "name_ar": "المركز الصحي — الفقهاء/الحوطة",
+  "type": "مركز صحي",
+  "village_slug": "fuqaha",
+  "services_ar": "خدمات صحية أولية",
+  "hours": "",
+  "staff_ar": "",
+  "status": "غير محدد",
+  "supporting_org": "",
+  "source": "وصفه الوصف الصحفي بأنه يقع في الحوطة امتداد قرية الفقهاء ويقدّم خدمات أولية للسكان.",
+  "verification": "medium",
+  "sources": [
+   "ayyam2008"
+  ]
+ },
+ {
+  "name_ar": "الوحدة الصحية ببلدة جبل حرير",
+  "type": "وحدة صحية",
+  "village_slug": "fuqaha",
+  "services_ar": "خدمات صحية أولية",
+  "hours": "",
+  "staff_ar": "",
+  "status": "غير محدد",
+  "supporting_org": "",
+  "source": "ذُكرت في زيارة محافظ الضالع لبلدة جبل حرير في 11 مارس 2017، حيث اطّلع على الوحدة الصحية والمركز الصحي.",
+  "verification": "medium",
+  "sources": [
+   "eshteraky_2017"
+  ]
+ }
+]
