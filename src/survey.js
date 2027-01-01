@@ -29,7 +29,6 @@ export async function surveyForm(ctx, msg = '', err = '') {
       <div><label>العمل</label><select name="p_occupation">${opts(OCCUPATION)}</select></div>
       <div><label>المرحلة الدراسية</label><select name="p_stage">${opts(STAGES)}</select></div>
       <div><label>اسم المدرسة/الجامعة</label><input type="text" name="p_school"></div>
-      <div><label>حالة صحية أو إعاقة (اختياري)</label><input type="text" name="p_health"></div>
     </div>
   </fieldset>`;
   const body = `${crumbs([[P(lang, '/'), 'الرئيسية'], [null, 'استبانة السكان']])}
@@ -37,6 +36,16 @@ export async function surveyForm(ctx, msg = '', err = '') {
     <h1>استبانة سكان جبل حرير</h1>
     <p>هذه الاستبانة تبني قاعدة بيانات حقيقية لسكان قرى جبل حرير بدلاً من الأرقام المقدّرة. تُعامل بياناتكم بسرّية: <b>الأسماء وبيانات التواصل تُحفظ داخل لوحة تحكم المنتدى فقط</b>، ولا يُنشر على الموقع إلا إحصاء مُجمَّع بلا أسماء.</p>
     ${notice('كل استمارة تُراجع من محرر قبل أن تُحتسب في الإحصاءات. ويمكنكم طلب تصحيح أو حذف بياناتكم عبر صفحة «شارك».', 'blue')}
+    <div class="notice" style="background:#fff;border:1px solid #dde5ec;color:#3c556e">
+      <b>سياسة الخصوصية باختصار:</b>
+      <ul style="margin:8px 0 0;padding-inline-start:20px;font-size:.92rem">
+        <li><b>من يطّلع:</b> محررو المنتدى المعتمدون فقط، عبر لوحة تحكم محمية بكلمة مرور، وكل اطّلاع أو تعديل يُسجَّل في سجل التدقيق. لا يظهر أي اسم أو رقم تواصل في الموقع العام.</li>
+        <li><b>ما يُنشر:</b> إحصاءات مُجمَّعة فقط (أعداد الأسر والأفراد وفئات عمرية ومستويات تعليم وأعمال)، ولا تُنشر أي مجموعة صغيرة يمكن أن تُعرّف بأفرادها.</li>
+        <li><b>الحق في التصحيح والحذف:</b> برقم المتابعة الذي يظهر بعد الإرسال يمكنكم طلب تصحيح بياناتكم أو حذفها كاملةً في أي وقت عبر صفحة «شارك»، ويُستجاب للطلب خلال مدة أسبوع.</li>
+        <li><b>مدة الاحتفاظ:</b> تُحفظ البيانات حتى إتمام الإحصاء وبحد أقصى <b>24 شهراً</b> من تاريخ الإرسال، ثم تُحذف أو تُحوَّل إلى إحصاء مُجمَّع بلا بيانات شخصية. (مدة مقترحة قابلة للتعديل بقرار الهيئة الإدارية.)</li>
+        <li><b>لا تُجمع بيانات صحية أو حساسة</b> في هذه الاستبانة.</li>
+      </ul>
+    </div>
     ${msg ? `<div class="ok">${esc(msg)}</div>` : ''}${err ? `<div class="err">${esc(err)}</div>` : ''}
     <form method="post" action="/survey" id="surveyForm" style="background:#fff;border:1px solid #dde5ec;border-radius:14px;padding:18px">
       <h3 style="margin-top:0">بيانات الأسرة</h3>
@@ -53,6 +62,10 @@ export async function surveyForm(ctx, msg = '', err = '') {
       <div id="persons">${personRow(0)}${personRow(1)}${personRow(2)}</div>
       <button class="btn small blue" type="button" id="addPerson">+ إضافة فرد</button>
       <input type="text" name="website" style="display:none" tabindex="-1">
+      <label style="display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:.92rem;font-weight:400">
+        <input type="checkbox" name="consent" value="yes" required style="margin-top:5px">
+        <span>أُقرّ بأنني بالغ (18 سنة أو أكثر)، وأنني مخوّل بإدخال بيانات أفراد هذه الأسرة، وأنني قرأت سياسة الخصوصية أعلاه وأوافق على معالجة البيانات لهذا الغرض الإحصائي.</span>
+      </label>
       <div style="margin-top:16px"><button class="btn" type="submit">إرسال الاستبانة</button></div>
     </form>
     <script>
@@ -74,18 +87,19 @@ export async function surveyForm(ctx, msg = '', err = '') {
 export async function surveySubmit(ctx, form) {
   const { db, lang, request } = ctx;
   if (form.get('website')) return surveyForm(ctx, 'تم استلام الاستبانة.');
+  if (form.get('consent') !== 'yes') return surveyForm(ctx, '', 'يجب تأكيد الإقرار قبل الإرسال (أنك بالغ ومخوّل بإدخال بيانات الأسرة).');
   const head = (form.get('head_name') || '').toString().trim().slice(0, 120);
   if (head.length < 3) return surveyForm(ctx, '', 'اكتب اسم رب الأسرة.');
   const names = form.getAll('p_name').map(v => v.toString().trim());
   const ages = form.getAll('p_age').map(v => v.toString().trim());
   const rels = form.getAll('p_relation'), sexes = form.getAll('p_sex'), edu = form.getAll('p_education'),
-    occ = form.getAll('p_occupation'), stage = form.getAll('p_stage'), school = form.getAll('p_school'), health = form.getAll('p_health');
+    occ = form.getAll('p_occupation'), stage = form.getAll('p_stage'), school = form.getAll('p_school');
   const persons = [];
   for (let i = 0; i < names.length; i++) {
     if (!names[i] && !ages[i]) continue;
     persons.push({ name: names[i] || null, relation: rels[i] || null, sex: sexes[i] || null, age: ages[i] ? Number(ages[i]) : null,
       education: edu[i] || null, occupation: occ[i] || null, school_stage: stage[i] || null, school_name: (school[i] || '').trim() || null,
-      health_note: (health[i] || '').trim() || null });
+      health_note: null });
   }
   const code = 'HR-' + randomId(3).toUpperCase();
   const ip = request.headers.get('cf-connecting-ip') || '';
@@ -106,6 +120,7 @@ export async function surveySubmit(ctx, form) {
 // ---------- public statistics (aggregates only) -----------------------------
 export async function populationPage(ctx) {
   const { db, lang } = ctx;
+  const MIN = 5; // never publish a group small enough to identify people
   const byVillage = (await db.prepare(`
     SELECT v.name_ar AS village, count(DISTINCT h.id) AS households, sum(COALESCE(h.members_count,0)) AS people
     FROM survey_households h LEFT JOIN villages v ON v.slug = h.village_slug
@@ -120,8 +135,16 @@ export async function populationPage(ctx) {
     JOIN survey_households h ON h.id=p.household_id WHERE h.status='approved' GROUP BY e ORDER BY n DESC`).all()).results || [];
   const occ = (await db.prepare(`SELECT COALESCE(p.occupation,'غير محدد') o, count(*) n FROM survey_persons p
     JOIN survey_households h ON h.id=p.household_id WHERE h.status='approved' GROUP BY o ORDER BY n DESC LIMIT 12`).all()).results || [];
-  const table = (title, rows, k1, k2, l1, l2) => rows.length ? `<h3>${esc(title)}</h3><table class="data"><thead><tr><th>${esc(l1)}</th><th>${esc(l2)}</th></tr></thead><tbody>
-    ${rows.map(r => `<tr><td>${esc(r[k1] ?? '—')}</td><td>${esc(String(r[k2]))}</td></tr>`).join('')}</tbody></table>` : '';
+  // Rows below the threshold are hidden, and their counts are folded into one note.
+  const table = (title, rows, k1, k2, l1, l2) => {
+    if (!rows.length) return '';
+    const shown = rows.filter(r => Number(r[k2]) >= MIN);
+    const hidden = rows.length - shown.length;
+    if (!shown.length) return `<h3>${esc(title)}</h3><p class="notice">بيانات غير كافية للنشر (أقل من ${MIN} حالات).</p>`;
+    return `<h3>${esc(title)}</h3><table class="data"><thead><tr><th>${esc(l1)}</th><th>${esc(l2)}</th></tr></thead><tbody>
+      ${shown.map(r => `<tr><td>${esc(r[k1] ?? '—')}</td><td>${esc(String(r[k2]))}</td></tr>`).join('')}</tbody></table>
+      ${hidden ? `<p style="font-size:.84rem;color:#6b7b8c">${hidden} ${hidden === 1 ? 'فئة' : 'فئات'} أُخفيت لأن عددها أقل من ${MIN} (بيانات غير كافية للنشر).</p>` : ''}`;
+  };
   const body = `${crumbs([[P(lang, '/'), 'الرئيسية'], [null, 'السكان والإحصاءات']])}
   <div class="wrap">
     <h1>السكان والإحصاءات</h1>
@@ -163,8 +186,8 @@ export async function surveyAdmin(req, db, user, action = 'list', id = null, for
       <div style="font-size:.8rem;color:#6b7b8c">${esc(fmtDate(h.submitted_at))}${h.contact ? ' · ' + esc(h.contact) : ''}</div>
     </div>
     <div style="font-size:.9rem">أفراد الأسرة: ${esc(String(h.members_count || (byH[h.id] || []).length))} ${h.address_note ? '· ' + esc(h.address_note) : ''}</div>
-    <table style="margin-top:8px"><thead><tr><th>الاسم</th><th>القرابة</th><th>الجنس</th><th>العمر</th><th>التعليم</th><th>العمل</th><th>الدراسة</th><th>المدرسة</th><th>ملاحظة صحية</th></tr></thead><tbody>
-      ${(byH[h.id] || []).map(p => `<tr><td>${esc(p.name || '—')}</td><td>${esc(p.relation || '')}</td><td>${esc(p.sex || '')}</td><td>${p.age ?? ''}</td><td>${esc(p.education || '')}</td><td>${esc(p.occupation || '')}</td><td>${esc(p.school_stage || '')}</td><td>${esc(p.school_name || '')}</td><td>${esc(p.health_note || '')}</td></tr>`).join('') || '<tr><td colspan="9">لا أفراد مسجلون</td></tr>'}
+    <table style="margin-top:8px"><thead><tr><th>الاسم</th><th>القرابة</th><th>الجنس</th><th>العمر</th><th>التعليم</th><th>العمل</th><th>الدراسة</th><th>المدرسة</th></tr></thead><tbody>
+      ${(byH[h.id] || []).map(p => `<tr><td>${esc(p.name || '—')}</td><td>${esc(p.relation || '')}</td><td>${esc(p.sex || '')}</td><td>${p.age ?? ''}</td><td>${esc(p.education || '')}</td><td>${esc(p.occupation || '')}</td><td>${esc(p.school_stage || '')}</td><td>${esc(p.school_name || '')}</td></tr>`).join('') || '<tr><td colspan="8">لا أفراد مسجلون</td></tr>'}
     </tbody></table>
     ${h.status === 'new' ? `<form method="post" action="/admin/survey/${h.id}/review" style="margin-top:10px">
       <input type="hidden" name="csrf" value="${esc(user.csrf)}">

@@ -282,7 +282,8 @@ export async function auditPage(req, db, user) {
 }
 
 export async function exportDb(req, db, user) {
-  if (!can(user, 'editor')) return html('forbidden', 403);
+  // Full-database export includes survey personal data, so it is admin-only.
+  if (user.role !== 'admin') return html('forbidden: تصدير قاعدة البيانات للمدير فقط', 403);
   const tables = ['villages', 'landmarks', 'figures', 'poets', 'poems', 'schools', 'facilities', 'projects',
     'news', 'feed_items', 'feeds', 'forum_members', 'timeline', 'documents', 'media', 'sources', 'pages',
     'submissions', 'settings', 'audit'];
