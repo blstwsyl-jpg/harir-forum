@@ -16,6 +16,7 @@ const adminShell = (user, active, inner, title = 'لوحة التحكم') => htm
       <div style="display:flex;gap:8px;flex-wrap:wrap">
         <a class="btn small blue" href="/admin">الرئيسية</a>
         <a class="btn small blue" href="/admin/review">مراجعة الأخبار</a>
+        <a class="btn small blue" href="/admin/survey">استبانات السكان</a>
         <a class="btn small blue" href="/admin/audit">سجل التدقيق</a>
         ${user.role === 'admin' ? '<a class="btn small blue" href="/admin/users">المستخدمون</a><a class="btn small blue" href="/admin/feeds">مصادر التجميع</a>' : ''}
         <a class="btn small blue" href="/admin/export">تصدير قاعدة البيانات</a>

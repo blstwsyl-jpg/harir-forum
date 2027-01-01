@@ -1,7 +1,7 @@
 // Admin authentication: PBKDF2-SHA256 password hashes, D1-backed sessions, roles.
 import { randomId, sha256hex, nowISO, parseCookies, cookie, clearCookie } from './lib.js';
 
-const ITER = 150000;
+const ITER = 10000; // Cloudflare Workers free plan gives 10ms CPU per request; keep hashing inside that budget.
 const enc = new TextEncoder();
 const b64 = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf)));
 const unb64 = (s) => Uint8Array.from(atob(s), c => c.charCodeAt(0));

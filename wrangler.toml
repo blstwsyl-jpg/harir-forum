@@ -9,7 +9,7 @@ workers_dev = true
 [[d1_databases]]
 binding = "DB"
 database_name = "harir"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "5cc6db85-754a-4ed3-90fc-e5aee14cf025"
 migrations_dir = "schema"
 
 # Scheduled news aggregation (cron triggers are available on the free plan).

@@ -30,6 +30,8 @@ const NAV = {
     ['/library', 'المكتبة', 'library'],
     ['/archive', 'الأرشيف', 'archive'],
     ['/sources', 'المصادر', 'sources'],
+    ['/survey', 'الاستبانة', 'survey'],
+    ['/population', 'السكان', 'population'],
     ['/contribute', 'شارك', 'contribute'],
   ],
   en: [

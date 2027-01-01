@@ -250,6 +250,39 @@ CREATE TABLE IF NOT EXISTS submissions (
   ip TEXT, created_at TEXT NOT NULL
 );
 
+-- ---------- population survey (استبانة السكان) ---------------------------
+-- Person-level data stays private: it is readable only in the admin panel.
+-- The public site shows aggregates of approved households, never names.
+CREATE TABLE IF NOT EXISTS survey_households (
+  id            INTEGER PRIMARY KEY AUTOINCREMENT,
+  code          TEXT NOT NULL UNIQUE,        -- public reference code
+  village_slug  TEXT,
+  village_text  TEXT,                        -- as typed by the submitter
+  head_name     TEXT NOT NULL,
+  contact       TEXT,                        -- private: never shown publicly
+  members_count INTEGER,
+  address_note  TEXT,
+  submitted_at  TEXT NOT NULL,
+  status        TEXT NOT NULL DEFAULT 'new', -- new | approved | rejected
+  reviewed_by   TEXT, reviewed_at TEXT, editor_note TEXT,
+  ip_hash       TEXT
+);
+CREATE TABLE IF NOT EXISTS survey_persons (
+  id            INTEGER PRIMARY KEY AUTOINCREMENT,
+  household_id  INTEGER NOT NULL REFERENCES survey_households(id) ON DELETE CASCADE,
+  name          TEXT,
+  relation      TEXT,
+  sex           TEXT,
+  age           INTEGER,
+  education     TEXT,
+  occupation    TEXT,
+  school_stage  TEXT,
+  school_name   TEXT,
+  health_note   TEXT,
+  notes         TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_survey_status ON survey_households(status, submitted_at DESC);
+
 CREATE TABLE IF NOT EXISTS settings (
   key TEXT PRIMARY KEY, value TEXT
 );

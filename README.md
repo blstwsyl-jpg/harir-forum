@@ -50,6 +50,12 @@ npx wrangler deploy
 | البيانات | `schema/schema.sql`, `schema/seed.sql`, `data/*.json` | المخطط والبيانات الأولية الموثقة |
 | الأدوات | `scripts/build_seed.py`, `scripts/make_admin.mjs`, `scripts/embed_logo.py` | توليد seed، إنشاء حساب إداري، تضمين الشعار |
 
+## 3.1) استبانة السكان | Population survey
+- `/survey` استمارة عامة (جوال أولاً): بيانات الأسرة + فرد لكل شخص (اسم، عمر، تعليم، عمل، مرحلة دراسية، مدرسة، ملاحظة صحية).
+- البيانات الشخصية **لا تظهر للعامة**: تُقرأ في `/admin/survey` فقط، ويعتمدها محرر.
+- `/population` ينشر إحصاءات مُجمَّعة (أسر/أفراد/فئات عمرية/تعليم/أعمال) من المعتمد فقط، بلا أسماء.
+- كل اعتماد أو رفض يُسجَّل في `audit`.
+
 ## 4) قواعد التحرير | Editorial rules (built into the code)
 
 - كل سجل يحمل `verification`: `high` / `medium` / `needs_check` ويُعرض في الواجهة كشارة.

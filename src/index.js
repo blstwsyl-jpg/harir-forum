@@ -9,6 +9,7 @@ import { runAggregation } from './feed.js';
 import * as C from './content.js';
 import * as C2 from './content2.js';
 import * as A from './admin.js';
+import * as S from './survey.js';
 
 const SITE_URL = (env) => env.SITE_URL || 'https://harir-forum.blstwsyl.workers.dev';
 const page = (b, status = 200) => new Response(b, { status, headers: { 'content-type': 'text/html; charset=utf-8' } });
@@ -54,6 +55,8 @@ export default {
         if (parts.length === 1) return await A.dashboard(request, db, user);
         if (parts[1] === 'review' && parts.length === 2 && method === 'GET') return await A.reviewQueue(request, db, user);
         if (parts[1] === 'review' && parts.length === 3 && method === 'POST') return await A.reviewAction(request, db, user, parts[2], await request.formData());
+        if (parts[1] === 'survey' && parts.length === 2) return await S.surveyAdmin(request, db, user);
+        if (parts[1] === 'survey' && parts[3] === 'review' && method === 'POST') return await S.surveyAdmin(request, db, user, 'review', parts[2], await request.formData());
         if (parts[1] === 'audit') return await A.auditPage(request, db, user);
         if (parts[1] === 'export') return await A.exportDb(request, db, user);
         if (parts[1] === 'users' && parts.length === 2) return await A.usersPage(request, db, user);
@@ -108,6 +111,9 @@ export default {
       else if (p === '/news') out = await C.newsList(ctx);
       else if (seg[0] === 'news' && seg[1]) out = await C.newsItem(ctx, seg[1]);
       else if (p === '/contribute') out = await C2.contribute(ctx, method === 'POST' ? await request.formData() : null);
+      else if (p === '/survey' && method === 'POST') out = await S.surveySubmit(ctx, await request.formData());
+      else if (p === '/survey') out = await S.surveyForm(ctx);
+      else if (p === '/population') out = await S.populationPage(ctx);
       if (!out) return notFound(ctx);
       return page(out);
     } catch (e) {
