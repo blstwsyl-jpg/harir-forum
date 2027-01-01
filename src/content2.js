@@ -14,8 +14,8 @@ export async function figures(ctx) {
   const body = `${crumbs([[P(lang, '/'), lang === 'en' ? 'Home' : 'الرئيسية'], [null, lang === 'en' ? 'People' : 'الشخصيات']])}
   <div class="wrap"><h1>${lang === 'en' ? 'Historical and cultural figures' : 'الشخصيات التاريخية والثقافية'}</h1>
   ${notice(lang === 'en'
-    ? 'Only people whose role is stated in a published source, or in the forum’s own official statement, are listed. Titles and achievements are never inferred.'
-    : 'لا يُدرج هنا إلا من ورد دوره في مصدر منشور أو في بيان رسمي للمنتدى. ولا تُنسب مناصب أو إنجازات بالاستنتاج.', 'blue')}
+    ? 'This section lists historical figures only. Names of living members and officials are not published on the site; positions are shown on the forum page instead.'
+    : 'هذا القسم للشخصيات التاريخية فقط. لا تُنشر أسماء الأحياء من أعضاء المنتدى ومسؤوليه على الموقع، وتُعرض المناصب في صفحة المنتدى بدلاً من الأسماء.', 'blue')}
   <div class="grid g3">${rows.map(f => `<article class="card">
     <span class="chip">${esc(f.kind || '')}</span>
     <h3><a href="${P(lang, '/figures/' + f.slug)}">${esc(f.name_ar)}</a></h3>
@@ -139,10 +139,13 @@ export async function forum(ctx) {
     <p class="lead">${esc(lang === 'en' ? SITE.tagline.en : SITE.tagline.ar)}</p>
     <div class="body"><p>${esc(page('about')?.body_ar || '')}</p></div>
     ${notice(lang === 'en' ? 'The name, board and declaration details below come from the published coverage of 4 November 2025 and from the forum’s own statement. The date of legal registration is still under verification and is not the same as the declaration date.' : 'الاسم والهيئة وتفاصيل الإشهار أدناه مأخوذة من التغطية المنشورة في 4 نوفمبر 2025 ومن بيان المنتدى. أما تاريخ التسجيل القانوني فما زال قيد التحقق، ولا يُعدّ تاريخ الإشهار تاريخاً للتأسيس القانوني.', 'blue')}
+    ${notice(lang === 'en'
+      ? 'Names of board members and founders are withheld from the public site on the board’s instruction; the record is kept in the admin panel. Positions are shown instead.'
+      : 'أسماء أعضاء الهيئة الإدارية والمؤسسين محجوبة عن الموقع العام بناءً على توجيه إدارة المنتدى، والسجل محفوظ في لوحة التحكم. وتُعرض الصفات والمناصب بدلاً من الأسماء.', 'blue')}
     ${bodyGroups.map(([key, label]) => {
       const list = members.filter(m => m.body === key);
       if (!list.length) return '';
-      return `<h3>${esc(label)}</h3><table class="data"><tbody>${list.map(m => `<tr><td><b>${esc(m.name_ar)}</b></td><td>${esc(m.role_ar)}</td><td>${verifBadge(m.verification, lang)}</td></tr>`).join('')}</tbody></table>`;
+      return `<h3>${esc(label)}</h3><table class="data"><tbody>${list.map(m => `<tr><td>${esc(m.role_ar)}</td><td>${verifBadge(m.verification, lang)}</td></tr>`).join('')}</tbody></table>`;
     }).join('')}
     <h3>${lang === 'en' ? 'Timeline' : 'الخط الزمني'}</h3>
     <ul class="src-list">${tl.map(x => `<li><b>${esc(fmtDate(x.date_text, lang))}</b> — <b>${esc(x.title_ar)}</b><div>${esc(x.body_ar || '')}</div><div style="margin-top:4px">${verifBadge(x.verification, lang)}</div></li>`).join('')}</ul>

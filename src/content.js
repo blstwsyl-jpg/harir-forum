@@ -155,6 +155,9 @@ export async function villages(ctx) {
   ${notice(lang === 'en'
     ? 'Coordinates for the villages are not yet available from a reliable map source, so none are invented. They will be added from a GPS field survey or a citable map.'
     : 'لا تتوفر إحداثيات موثوقة لقرى الجبل بعد، ولذلك لم تُخترع أي إحداثيات؛ تُضاف من مسح GPS ميداني أو من خريطة قابلة للاستشهاد.', '')}
+  <div class="tags" style="margin:6px 0 4px"><b style="font-size:.9rem">${lang === 'en' ? 'All documented villages:' : 'كل القرى الموثقة:'}</b>
+    ${[...rows].sort((a,b)=>a.name_ar.localeCompare(b.name_ar,'ar')).map(v => `<a class="chip" href="${P(lang, '/villages/' + v.slug)}">${esc(v.name_ar)}</a>`).join('')}
+  </div>
   ${Object.entries(groups).map(([center, list]) => `<section class="block">${secHead(lang === 'en' ? 'Centre: ' + center : 'مركز ' + center)}
     <div class="grid g4">${list.map(v => `<a class="card" href="${P(lang, '/villages/' + v.slug)}" style="text-decoration:none">
       <h3 style="font-size:1rem">${esc(v.name_ar)}</h3>
